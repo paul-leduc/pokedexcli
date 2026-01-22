@@ -1,0 +1,8 @@
+# build outputs
+pokedexcli
+bin/
+*.exe
+*.out
+
+# logs
+*.log
